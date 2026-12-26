@@ -16,6 +16,12 @@
 
 VLA stands for vision, language, action: multimodal AI that sees, reads and moves. We are KineForge AI-lab, and KineForge 2.1 is our latest model. **1.5B parameters in total.** Most of them are an open vision-language base that we keep frozen. The 0.8M on top are ours: they find the target, judge the distance and move the legs.
 
+| Make it walk | Tell it where to go |
+|---|---|
+| [![A mouse clicks on the floor and the small robot walks there](assets/play-walker.webp)](https://huggingface.co/spaces/KineforgeLab/kineforge-walker) | [![The robot hears a sentence and walks to the thing](assets/play-tell.webp)](https://huggingface.co/spaces/KineforgeLab/tell-the-robot) |
+
+**New:** [We trained a robot on things that do not exist](https://huggingface.co/spaces/KineforgeLab/things-that-do-not-exist), a short article with buttons to press.
+
 ## Try it
 
 The weights are on Hugging Face. Open [Scout](https://huggingface.co/KineforgeLab/KineForge-2.1-Scout) or [Ranger](https://huggingface.co/KineforgeLab/KineForge-2.1-Ranger) there, log in and accept the license. Access opens at once. Then:
