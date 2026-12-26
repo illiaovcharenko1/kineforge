@@ -1,0 +1,236 @@
+KineForge Open Weights License
+Version 1.0, 26 December 2026
+
+IN SHORT (this box only helps you read, the numbered terms are what counts)
+
+  - Free for personal projects, study, teaching, non-commercial research,
+    and for testing before you buy.
+  - Commercial use needs a paid license first: team@brightforge.ltd
+  - You may publish your own non-commercial versions. Credit KineForge and
+    keep this license on them.
+  - Do not re-upload our original weights. Send people to our page.
+  - Tested in simulation only. Never let it be the thing that keeps people safe.
+  - These are open weights. This is not an open-source license.
+
+
+1. WORDS USED HERE
+
+1.1 "Brightforge", "we" and "us" mean the Finnish company that trades as
+    Brightforge Software Oy, runs KineForge AI-lab and publishes
+    https://brightforgesoft.fi, and any company that takes over its rights.
+
+1.2 "You" means the person or organization that uses the Materials. If you
+    accept this license for an organization, you confirm that you are allowed
+    to do so, and the organization is bound by it.
+
+1.3 "Weights" means the trained parameters published with this license, in any
+    file format or precision.
+
+1.4 "Materials" means the Weights and everything else of ours that is published
+    with this license: code, configuration, documentation, reports, pictures,
+    videos and interactive pages. Parts made by others, which are named in
+    LICENSES.md or carry their own license, are not Materials.
+
+1.5 "Derivative" means anything based on the Materials. This includes modified
+    code, Weights that were fine-tuned, merged, quantized, pruned or converted,
+    and any model trained to imitate the Weights with the help of their Outputs
+    or internal features.
+
+1.6 "Output" means what the Weights return for your input. We claim no ownership
+    of Outputs.
+
+1.7 "Commercial Use" means any use intended for or directed toward commercial
+    advantage or payment, whether or not it makes a profit. Section 3 gives
+    examples.
+
+
+2. WHAT YOU MAY DO FOR FREE
+
+2.1 As long as you follow this license, we grant you a worldwide, non-exclusive,
+    non-transferable, royalty-free license, without the right to sublicense, to
+    download, run, study and modify the Materials and to create Derivatives, for
+    any purpose that is not Commercial Use.
+
+2.2 These uses are free:
+    (a) personal projects and hobbies;
+    (b) study and teaching, including at schools and universities;
+    (c) research that is not aimed at a commercial product, and publishing its
+        results;
+    (d) benchmarks, tests and criticism, whatever they show;
+    (e) evaluation: a company may test the Materials internally for up to 60
+        days to decide whether it wants to buy a license. Evaluation does not
+        include customers, production or anything you ship;
+    (f) articles, videos and talks about the Materials, even if they earn money.
+
+2.3 The license covers those of our patent claims that you cannot avoid using
+    when you use the unmodified Materials as allowed here, and no others.
+
+
+3. WHAT NEEDS A PAID LICENSE
+
+3.1 Commercial Use is not allowed without a separate license from Brightforge,
+    agreed in writing before the use starts. E-mail counts as writing. Examples
+    of Commercial Use:
+    (a) putting the Materials or a Derivative into a product, robot, app or
+        service that is sold, rented, licensed, paid for by advertising or used
+        to win customers;
+    (b) offering them to others as a hosted service or an API;
+    (c) using them in paid work for a client;
+    (d) using them in the operations of a business, beyond the evaluation in 2.2(e);
+    (e) using the Materials or Outputs to train or improve a model that is
+        itself used commercially.
+
+3.2 Write to team@brightforge.ltd. If you are not sure whether your use is
+    commercial, ask. Until we answer, treat it as commercial.
+
+
+4. SHARING
+
+4.1 Original Weights. Do not re-upload, mirror, sell or hand on the original
+    Weights, converted copies included. Send people to the official page, where
+    they accept this license themselves. Inside your own class or research group
+    you may share a copy with people who have accepted this license.
+
+4.2 Derivatives. You may publish a Derivative free of charge and for
+    non-commercial purposes if you:
+    (a) put it under this license, include the full text and add no terms that
+        contradict it;
+    (b) keep our copyright, license and attribution notices;
+    (c) say that you changed the Materials and what you changed;
+    (d) write "Built with KineForge by Brightforge", with a link to the official
+        page, where people will see it, for example at the top of the model
+        card, and name our model as the base model in the metadata;
+    (e) let people download weights only after they accept this license,
+        wherever the platform makes that possible.
+    People who receive a Derivative from you get their license to our part
+    directly from us, on these terms.
+
+4.3 Our code and documents may be shared unchanged under 4.2(a) and (b).
+
+
+5. NAMES AND HONESTY
+
+5.1 This license gives you no right to the names and logos of KineForge and
+    Brightforge, except for the credit in 4.2(d) and for true statements such as
+    "works with KineForge 2.1". Do not use these names as the name, or as the
+    first word of the name, of your own model, product or service.
+
+5.2 Do not say or suggest that you made the Materials, or that we made, checked
+    or approved your version. Do not remove or hide notices or marks that show
+    where the Weights come from.
+
+
+6. WHAT NOBODY MAY DO
+
+You may not use the Materials, a Derivative or Outputs to:
+    (a) develop or operate weapons, or any system meant to injure people or to
+        select them as targets;
+    (b) identify, track or watch people unlawfully;
+    (c) break the law, including sanctions and export-control rules, or violate
+        the rights of others.
+You may not get around the access step on the official page or pass your access
+on to others.
+
+
+7. ROBOTS AND SAFETY
+
+7.1 The Materials were tested in simulation only. They are not certified and are
+    not a safety component. They are not meant for any use in which a mistake
+    could injure someone, such as vehicles in traffic, medical or care devices,
+    or machines working close to people.
+
+7.2 If you still run them on a physical machine, that is your decision and your
+    responsibility. Assess the risks, keep people and animals out of reach, have
+    an emergency stop and limits that work without the model, and follow the
+    safety law that applies to your machine.
+
+
+8. PARTS MADE BY OTHERS
+
+The base models and tools named in LICENSES.md belong to their authors and come
+under their own licenses. We do not include the base models. You get them from
+their authors and accept their terms yourself. A paid license from us covers our
+part only. Nothing here limits the rights those other licenses give you.
+
+
+9. IF YOU SEND US SOMETHING
+
+If you send us code, data, text or ideas, for example in a pull request, you keep
+your rights in them. You confirm that you are allowed to give them to us, and you
+allow us to use, change, publish and license them worldwide, without time limit
+and without payment, under any license, including commercial ones.
+
+
+10. WHEN IT ENDS
+
+10.1 This license ends automatically if you break it. If the breach can be
+     repaired and you repair it within 30 days after you learn of it, the license
+     comes back. This does not make past Commercial Use free: we may claim the
+     compensation and damages the law provides for.
+
+10.2 It also ends if you start a legal action claiming that the Materials
+     infringe your patent or copyright, unless you are only defending yourself.
+
+10.3 When it ends, stop using the Materials and your Derivatives, delete your
+     copies and take published Derivatives offline. Sections 5 and 7 to 13 stay
+     in force. People who received a Derivative from you and follow this license
+     keep their rights.
+
+
+11. NO WARRANTY
+
+The Materials come free of charge and as they are. We make no promise, express or
+implied, that they are correct, safe, available, fit for a purpose or free of
+other people's rights. Checking Outputs is up to you.
+
+
+12. LIABILITY
+
+12.1 As far as the law allows, we are not liable for any loss or damage that comes
+     from the Materials, Derivatives or Outputs. This includes lost profit, lost
+     data, damaged equipment and indirect loss.
+
+12.2 If we are liable in spite of 12.1, our total liability is limited to 100
+     euros.
+
+12.3 Nothing in this license limits liability that the law does not allow anyone
+     to limit, such as liability for intent or gross negligence, mandatory
+     product liability, or the rights of consumers.
+
+12.4 If you use the Materials for an organization, that organization covers claims
+     of third parties against us, and the reasonable costs of dealing with them,
+     that arise from its use, its robots or products, its Derivatives or its
+     breach of this license.
+
+
+13. THE REST
+
+13.1 You accept this license when you press the accept button on the official
+     page, or when you download or use the Materials. If you do not agree, do not
+     use them. If you are under 18, a parent or guardian has to accept for you.
+
+13.2 Only the license text published with the Materials counts. A statement
+     somewhere else that KineForge 2.1 is under a different license, for example
+     on a page or in a draft written before this license, grants no rights.
+
+13.3 All rights that are not granted here are reserved. Rights that the law gives
+     you and that a contract cannot take away, for example for research, teaching
+     and quotation, stay untouched.
+
+13.4 We may publish new versions of this license for new releases. What you
+     downloaded under this version stays under this version.
+
+13.5 If one term turns out to be invalid, the others stay in force. If we do not
+     act on a breach, we do not give up our rights. You may not transfer this
+     license. We may transfer our rights and duties to a successor.
+
+13.6 Finnish law applies, without its conflict-of-law rules. Disputes go to the
+     District Court of Helsinki. If you are a consumer, you keep the protection
+     and the courts of the country where you live.
+
+13.7 This English text is the binding one. Questions and paid licenses:
+     team@brightforge.ltd
+
+
+Copyright 2026 Brightforge Software Oy (KineForge AI-lab). All rights reserved
+except as granted above.

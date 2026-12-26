@@ -1,0 +1,9 @@
+KineForge 2.1 Ranger
+Copyright 2026 Brightforge Software Oy
+
+Our part is under the KineForge Open Weights License 1.0 (see LICENSE).
+The Ranger network was trained on features of NVIDIA GR00T N1.7. GR00T N1.7 itself is not included.
+It is available from https://huggingface.co/nvidia/GR00T-N1.7-3B
+
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License
+Built on NVIDIA Cosmos

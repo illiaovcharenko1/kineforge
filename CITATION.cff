@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "KineForge 2.1: a small vision-language-action model for walking robots"
+message: "If you use this, please cite it."
+type: software
+authors:
+  - name: KineForge AI-lab, Brightforge
+license-url: "https://huggingface.co/KineforgeLab/KineForge-2.1-Scout/blob/main/LICENSE"
+url: "https://huggingface.co/KineforgeLab"
+date-released: 2026-12-26
